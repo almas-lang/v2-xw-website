@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import { Suspense } from "react";
+import SaleshubTracker from "@/components/SaleshubTracker";
 
 // Fonts are self-hosted from the @fontsource-variable packages. next/font/google
 // fetched them from Google at build time, and Google intermittently returns
@@ -42,6 +44,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={`${plusJakarta.variable} ${inter.variable} antialiased overflow-x-hidden`}>
         {children}
+        <Suspense fallback={null}><SaleshubTracker /></Suspense>
       </body>
     </html>
   );

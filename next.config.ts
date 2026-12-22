@@ -25,6 +25,12 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  // Saleshub's lead-facing pages (booking, reschedule, cancel) are served on this address: /book/* is proxied to
+  // Saleshub, the same way /api/track relays page views. Saleshub loads its own scripts from its own address.
+  async rewrites() {
+    const saleshub = (process.env.SALESHUB_URL ?? 'https://sales.xperiencewave.com').replace(/\/+$/, '');
+    return { beforeFiles: [{ source: '/book/:path*', destination: `${saleshub}/book/:path*` }] };
+  },
   async headers() {
     return [
       // Search Console listed manifest.json under "Crawled, currently not indexed"

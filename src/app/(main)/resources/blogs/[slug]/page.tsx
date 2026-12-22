@@ -17,9 +17,249 @@ import WorkshopCheatsheetGate from '@/components/blog/WorkshopCheatsheetGate';
 import AgenticUxPrinciplesGate from '@/components/blog/AgenticUxPrinciplesGate';
 import DesignStrategyGptGate from '@/components/blog/DesignStrategyGptGate';
 import CareerConversationCheatsheetGate from '@/components/blog/CareerConversationCheatsheetGate';
+import RecruitmentAudienceMapGate from '@/components/blog/RecruitmentAudienceMapGate';
 
 // Blog content with internal links for SEO
 const blogContent: Record<string, React.ReactNode> = {
+  'why-ux-designers-cant-get-interviews': (
+    <>
+      <p className="text-lg md:text-xl text-g600 leading-relaxed mb-6">
+        You applied to 150 jobs last month. LinkedIn, Naukri, Wellfound, that new platform someone in your WhatsApp group recommended. Maybe you even set up one of those tools that auto-applies while you sleep, cos someone on Instagram told you it&apos;s a system. And you got nothing. Not even a screening call from an HR person who knows Figma exists but couldn&apos;t tell you the difference between a wireframe and a mockup.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        So the story you&apos;re telling yourself goes like this: the market is bad. AI took the jobs. Employers don&apos;t see talent. It&apos;s just not my day. That story is warm in the moment and absolutely useless for cracking the next opportunity.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        I run hundreds of strategy calls at Xperience Wave every year. Designers with 2 years of experience and designers with 20. People who consistently get calls and people who think one call would change everything. What I see in both groups is the same blind spot: they haven&apos;t figured out that delivering good work inside a project is one skill, and packaging that work for a recruitment audience of completely different kinds of people, with a completely different level of competition, is a separate skill altogether.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-8">
+        You&apos;ve spent years learning how to perform in a team. You haven&apos;t spent a single hour learning how to sell what you can do. And that&apos;s why you&apos;re invisible.
+      </p>
+
+      <h2 id="what-the-data-says" className="font-heading text-2xl md:text-3xl font-bold text-carbon mt-10 mb-4">
+        What the Data Actually Says About Clicking &quot;Apply&quot;
+      </h2>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Before you send another application, look at these numbers. All of them come from published hiring research.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">The 6-second filter.</strong> Eye-tracking studies (Ladders, replicated by multiple recruiting firms) show recruiters spend 6 to 7 seconds on a resume before deciding whether to keep reading. In that window, they scan your current title, current company, and maybe two bullet points. Everything else on your resume is invisible on the first pass. If those 6 seconds don&apos;t pass their filter, your three pages of carefully written experience don&apos;t exist. <span className="text-sm text-g400">(Source: Ladders eye-tracking study; confirmed by UXFolio recruiter research 2026, BrainStation recruiter interviews)</span>
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">500 to 800 applicants per posting.</strong> A single entry-level UX role in 2025 was pulling 500 to 800 applications. Applications per hire have tripled since 2021, from roughly 100 to nearly 300 across all roles. <span className="text-sm text-g400">(Source: MentorCruise 2026 hiring analysis; Ashby 2026 Talent Trends Report, 109 million applications analysed)</span>
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">Mass applying makes it worse, not better.</strong> Huntr&apos;s Q1 2026 report tracked 139,927 applications from 25,635 job seekers. Designers who sent 11 to 20 targeted applications had an interview rate of 9.25% per application. Designers who sent 100+ had a rate of 2.58%. That&apos;s not diminishing returns. That&apos;s actively sabotaging yourself. More applications, lower quality per application, lower hit rate. <span className="text-sm text-g400">(Source: Huntr Q1 2026 Job Search Trends Report)</span>
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">Tailored beats generic by 3x.</strong> Kickresume ran an experiment in 2026 comparing human-written, AI-generated, and tailored resumes. Human-written resumes got responses on 31% of applications. Raw AI resumes got 10%. Tailored AI resumes got 18%. The act of customising each application to the specific role nearly doubled the response rate even for AI-generated content. <span className="text-sm text-g400">(Source: Kickresume 2026 Job Application Experiment)</span>
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">Median time to offer: 102 to 108 days.</strong> And climbing. Up from 78 days in Q3 2025 to 108 days in Q1 2026. If you started looking today, statistically, you&apos;re looking at 3.5 months before a first offer lands. <span className="text-sm text-g400">(Source: Huntr Q1 and Q3 2026 Reports)</span>
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-8">
+        The mass-apply strategy isn&apos;t a strategy. It&apos;s a lottery ticket bought 200 times with the same numbers. And the data proves it performs worse than applying to 15 jobs with actual preparation behind each one.
+      </p>
+
+      <h2 id="delivering-vs-selling" className="font-heading text-2xl md:text-3xl font-bold text-carbon mt-10 mb-4">
+        Why the Gap Exists: Delivering vs Selling
+      </h2>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        You can run a research study. You can build a user flow, prototype in Figma, present to stakeholders, ship with engineers. Inside your team, in your culture, with your constraints, you deliver well. I believe you.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        That skill has almost nothing to do with getting hired.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Getting hired requires you to take the work you&apos;ve done, pull out the parts a stranger would care about, translate those parts into language that five different kinds of strangers each understand, and put it in front of them in a format they can process in 6 seconds. That&apos;s productisation. You&apos;re packaging yourself as a product and putting yourself on a shelf next to 500 other products.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Most designers treat this as beneath them. Or they assume it should happen naturally if they&apos;re good enough. It doesn&apos;t. The market is full of skilled designers who are completely invisible cos they&apos;ve never spent time learning to sell.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        And here&apos;s the part that connects back to everything else. Most UX designers have zero eye for business. They can&apos;t describe how a customer funnel works. They&apos;ve never thought about conversion rates or retention loops or what happens between a user seeing an ad and becoming a paying customer. They skip all of that cos it feels like someone else&apos;s domain. And cos they&apos;ve never learned this language, they can&apos;t apply it to themselves either.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        They can&apos;t see their own sales funnel. Can&apos;t figure out how to position themselves as a product, how to build a pipeline of the right opportunities, how to convert attention into interviews. The same thinking that would help them understand a business is the thinking that would help them get hired. Without it, all that&apos;s left is clicking &quot;Apply&quot; on every listing and waiting.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-8">
+        We wrote about this gap in depth in <em>3 Questions That Tell You Where You Actually Stand in Your Design Career</em>. The third question, relational maturity, is where this blind spot lives. If you can&apos;t translate your work into business terms for a stakeholder, you can&apos;t translate it for a recruiter either. Same muscle.
+      </p>
+
+      <h2 id="shampoo-on-the-shelf" className="font-heading text-2xl md:text-3xl font-bold text-carbon mt-10 mb-4">
+        The Shampoo on the Shelf
+      </h2>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Think about the last time you picked a shampoo in a store where 50 other manufacturers had their bottles on the same shelf. You picked one. That bottle didn&apos;t apply for the job. It didn&apos;t sit through an interview. It didn&apos;t feel small while you negotiated whether its existence was worth your money. It was positioned at eye level, the packaging told you exactly what it does in two seconds, and the brand had already planted enough recognition that you trusted it before you touched it.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Your job search works exactly like this. You&apos;re a product on a shelf with 200 to 800 other products. The recruiter is the shopper. They&apos;re walking down the aisle with a list, and they&apos;re going to grab the bottle that matches their list fastest.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        If your bottle says &quot;passionate UX designer seeking challenging opportunities to grow and make an impact,&quot; you&apos;re generic. You&apos;re the white-label shampoo with no brand, no positioning, and no reason to be picked over the other 499.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        If your bottle says &quot;product designer who reduced checkout abandonment by 22% at a fintech serving 4M users,&quot; you&apos;re specific. You&apos;re the bottle the fintech recruiter reaches for without reading the back label. You got picked cos you made it easy for the right shopper to find you.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-8">
+        This is exactly how we approach senior positioning at Xperience Wave. We wrote about why owning a specific position in the market matters more than being broadly &quot;good&quot; in <Link href="/resources/blogs/ux-career-ladder-india" className="text-accent hover:underline font-medium">The UX Career Ladder Is Broken in India</Link>. The career ladder is broken partly cos designers try to be everything to everyone instead of being unmistakably the right fit for one kind of role.
+      </p>
+
+      <h2 id="know-your-customer" className="font-heading text-2xl md:text-3xl font-bold text-carbon mt-10 mb-4">
+        Know Your Customer: The Recruitment Funnel You&apos;ve Never Studied
+      </h2>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        You&apos;re a UX designer. You know the value of understanding your user before building something. You&apos;d never design a product without talking to the people who&apos;ll use it.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        So why have you never studied the people who decide whether you get hired?
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        The recruitment process puts you through a gate and then in front of multiple audiences, usually in a consistent order. Each audience evaluates you differently, speaks a different language, and can kill your candidacy for a completely different reason.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">The gate: ATS (Applicant Tracking System).</strong> This isn&apos;t an audience. It&apos;s a filter. Software scans your resume before any human sees it. 90%+ of large companies use it. It matches strings, not context. If the job posting says &quot;user research&quot; and your resume says &quot;usability studies,&quot; the system might not connect them. You pass this gate by mirroring the exact phrases from the job description. No creativity needed. Just text parsing survival.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">Audience 1: The recruiter.</strong> First human to see your resume. This could be an in-house HR recruiter, a third-party talent acquisition agency, or a pooling team that sources candidates across multiple companies. Usually not a designer. They process 50 to 100+ resumes per role. They&apos;re scanning for: does the title match? Right number of years? Right location? Can they spot the keywords the hiring manager briefed them on? This person decides your fate in 6 seconds. If your resume leads with &quot;passionate about creating delightful user experiences,&quot; you&apos;ve burned your 6 seconds on a sentence that tells them nothing about whether you fit the spec. Third-party agencies are even faster cos they&apos;re working multiple roles simultaneously and they get paid only when they fill the position, so your resume has to match their brief instantly or it&apos;s gone.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">Audience 2: The hiring manager.</strong> This person understands design. They open your portfolio and spend 30 to 90 seconds per case study before deciding whether to read deeper. They want to know: can this person identify problems, not just push pixels? Do they think about why a decision was made, or just show what was made? An 8-page case study with post-it photos and wireframe progressions loses to a 2-page case study that leads with the problem, the decision you made, and what changed cos of it. We covered how to structure this in <em>How to Realistically Prepare for Design Interviews</em>.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">Audience 3: The design team.</strong> Other designers evaluating peer fit. They care about how you think under ambiguity, how you handle critique, whether you bring a perspective the team doesn&apos;t already have. They&apos;re not reading your portfolio at this stage. They&apos;re watching you think out loud in a whiteboard session or a design exercise. This is the audience that cares about the ugly work, the messy trade-offs, the decisions that didn&apos;t have clean answers. We wrote about handling this exact dynamic in <Link href="/resources/blogs/facilitate-workshop-everyone-knows-more" className="text-accent hover:underline font-medium">How to Run a Design Workshop When You&apos;re Not the Expert in the Room</Link>.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">Audience 4: The cross-functional round.</strong> This is where most designers treat the room as one audience and lose. It&apos;s not one audience. Each person in that room is evaluating you through a completely different lens.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">The founder</strong> is looking for agility, adaptability, and culture fit. Can this person operate in chaos? Will they figure things out when there&apos;s no process? Do they care about the company&apos;s mission or are they just looking for a paycheck? Founders don&apos;t care about your design process. They care about whether you&apos;ll survive and push things forward when everything is on fire.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">The PM</strong> is asking a very specific question: will this person be a partner or a pain? Will they challenge my roadmap in useful ways or will they fight me on every decision? PMs want designers who understand product constraints, who can prioritise, and who won&apos;t treat every sprint as a battle for design purity. If you come across as someone who needs to &quot;own the user experience&quot; and won&apos;t ship without perfect research, the PM writes you off.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">The engineering lead</strong> wants to know: can this person ship? Do they understand what&apos;s technically expensive versus what&apos;s cheap? Will they hand me designs that are buildable or will I spend half my sprint explaining why their animation doesn&apos;t work on Android? Do they know enough about how software gets built to have a useful conversation about trade-offs? The engineering lead also wants to know if you respect their constraints or treat them as obstacles.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Each of these people can veto your hire independently. And each one needs to hear a different version of your story. We covered the translation skill for non-design stakeholders in <Link href="/resources/blogs/career-conversation-non-design-manager" className="text-accent hover:underline font-medium">How to Have a Career Growth Conversation When Your Manager Doesn&apos;t Understand Design</Link>. The same framing works in interviews.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Four audiences and a gate. Four different languages. One resume, one portfolio, one pitch. If you haven&apos;t thought about who each audience is and what each one needs to hear, you&apos;re sending the same generic message to four different markets and wondering why none of them respond.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        We built a detailed sheet that breaks down every audience in the design hiring funnel: who they are, what they&apos;re scanning for, what motivates them, their pet peeves, and exactly how to speak their language. It&apos;s the kind of reference you keep open on your phone before every application and every interview round.
+      </p>
+      <RecruitmentAudienceMapGate />
+
+      <h2 id="building-your-positioning" className="font-heading text-2xl md:text-3xl font-bold text-carbon mt-10 mb-4">
+        Building Your Positioning: The Shelf Label
+      </h2>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Understanding your audience is one skill. Translating that understanding into a form where the right recruiter can find you, understand you, and want you is another.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Your positioning answers one question: when a recruiter with a specific need scans 200 resumes, why do they stop at yours?
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        The answer can&apos;t be &quot;I&apos;m a good designer.&quot; Every resume says that. The answer has to be specific enough that the right recruiter stops and the wrong recruiter skips you. Being irrelevant to the wrong recruiter is as important as being visible to the right one.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        A positioning statement reads like this: &quot;Product designer with 4 years in B2B SaaS, focused on complex workflow tools. Led the redesign of a task management system used by 12,000 daily active users, reducing average task completion time by 31%.&quot;
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        That&apos;s a shelf label. A recruiter scanning for a B2B SaaS product designer stops here. A consumer mobile recruiter skips it. Both outcomes are correct.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Your positioning has to show up consistently in three places:
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">Your resume.</strong> The top third of page one is all that matters on the first pass. Your summary should contain: your title, your specialisation, years of experience, and one quantified result. No objectives (&quot;seeking a challenging role&quot;). No personality adjectives (&quot;passionate,&quot; &quot;creative&quot;). Those waste your 6 seconds on words that every other resume also contains.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">Your LinkedIn.</strong> Your headline is your shelf label. &quot;UX Designer&quot; tells nobody anything. &quot;Product Designer | B2B SaaS | Complex Workflows | 31% faster task completion at [Company]&quot; tells the right recruiter everything they need to decide in 2 seconds. Your About section is your 30-second pitch. First person, what problems you solve, one or two outcomes, what you&apos;re looking for.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        <strong className="text-carbon">Your portfolio.</strong> Two case studies maximum. Two pages each. Problem, your role, approach (the why, not the what), outcome with numbers. If the first scroll doesn&apos;t answer &quot;what was the problem and what did this person&apos;s work change,&quot; the remaining pages are decoration. And get a custom domain. ₹500-1,000 per year. If your portfolio lives on a free Framer subdomain, you&apos;re presenting yourself the way a designer with no investment in their own brand would. The recruiter notices.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-8">
+        We talked about how the market is specifically rewarding designers who can position themselves at this level in <Link href="/resources/blogs/ux-job-market-india-sep-2026" className="text-accent hover:underline font-medium">The UX Job Market Isn&apos;t Dead, It Restructured</Link>. The 43% salary premium for AI-fluent roles? Those designers aren&apos;t just skilled. They&apos;re positioned so the market can see the skill. Positioning is the difference.
+      </p>
+
+      <h2 id="turn-heads-before-you-apply" className="font-heading text-2xl md:text-3xl font-bold text-carbon mt-10 mb-4">
+        Making Them Turn Their Heads Before You Apply
+      </h2>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        The best roles, the ones paying 30-40% more than whatever&apos;s on a job board, often get filled before they&apos;re posted. Someone tells a friend, the friend talks to the hiring manager, the role is gone before it hits LinkedIn.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Referrals are 18 times more effective than cold applications. That&apos;s not a soft suggestion to &quot;network more.&quot; It&apos;s a structural fact about how hiring works.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        To access that layer, you need to be visible before you need a job.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Write about what you&apos;ve learned on LinkedIn. Not thought leadership. Specific things from your actual work. &quot;We ran an A/B test on our onboarding flow. The variant that removed one step increased activation by 14%. Here&apos;s why I think that happened.&quot; That post, seen by the right design lead, does more than 100 applications on Naukri.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Engage with design communities in your city. Go to meetups. Answer questions in Slack groups. Comment on other people&apos;s work with something specific, not &quot;great work!&quot; When a hiring manager googles your name, the results should show someone who thinks publicly about design. Not a blank page.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-8">
+        None of this is fast. But the designers I work with who&apos;ve made this shift, the ones who stopped mass-applying and started positioning themselves, they&apos;re the ones landing roles with substantially higher compensation without learning a single new tool. Gopicca&apos;s story is a good example. She was already a strong designer. What changed wasn&apos;t her skill. It was how the market could see her skill. <Link href="/resources/blogs/gopicca-designer-to-product-leader" className="text-accent hover:underline font-medium">Read her full case study</Link>.
+      </p>
+
+      <h2 id="what-to-do-this-week" className="font-heading text-2xl md:text-3xl font-bold text-carbon mt-10 mb-4">
+        What to Do This Week
+      </h2>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Stop applying to anything for 48 hours. Use that time for five things:
+      </p>
+      <ol className="list-decimal pl-6 space-y-3 text-base md:text-lg text-g600 mb-6">
+        <li>Download the <Link href="/resources/tools/ux-recruitment-audience-map" className="text-accent hover:underline font-medium">Recruitment Audience Map</Link> from this blog. Read it.</li>
+        <li>Write your positioning statement. One sentence. Title, specialisation, one result.</li>
+        <li>Put that statement in the top third of your resume, your LinkedIn headline, and your portfolio homepage.</li>
+        <li>Pick 5 roles that actually match your positioning. Apply to those 5 only, with your resume tailored to each job description&apos;s specific language.</li>
+        <li>Write one LinkedIn post about something real you learned in your last project. Something specific, with a number if you have one.</li>
+      </ol>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Five applications with positioning behind them will outperform the next 200 you were about to send. The data says so. Your experience probably says so too, if you&apos;re honest about what 200 applications have produced so far.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-8">
+        If you&apos;ve been applying for months and not getting calls, that&apos;s the exact problem our strategy calls are built to diagnose. Thirty minutes. We look at your resume, your LinkedIn, your portfolio, and your positioning. We tell you which audience you&apos;re losing and why. No pitch. <a href="https://app.xperiencewave.com/book/dc-strategy-call" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-medium">Book a call</a>.
+      </p>
+
+      <h2 id="free-resource" className="font-heading text-2xl md:text-3xl font-bold text-carbon mt-10 mb-4">
+        Free Resource: The UX Recruitment Audience Map
+      </h2>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-6">
+        Every person in your hiring funnel broken down: who they are, what they evaluate, what turns them off, and how to speak their language. It also includes a one-page quick reference of what to say to each audience. Free.
+      </p>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-8">
+        <Link href="/resources/tools/ux-recruitment-audience-map" className="text-accent hover:underline font-medium">Download the UX Recruitment Audience Map</Link>
+      </p>
+
+      <h2 id="further-reading" className="font-heading text-2xl md:text-3xl font-bold text-carbon mt-10 mb-4">
+        Further Reading on Xperience Wave
+      </h2>
+      <ul className="list-disc pl-6 space-y-3 text-base md:text-lg text-g600 mb-6">
+        <li><Link href="/resources/blogs/why-no-ux-interview-calls" className="text-accent hover:underline font-medium">Why You&apos;re Not Getting UX Interview Calls (It&apos;s Not Your Portfolio)</Link></li>
+        <li><Link href="/resources/blogs/ux-job-market-india-sep-2026" className="text-accent hover:underline font-medium">The UX Job Market in India (Sep 2026): What&apos;s Actually Hiring, What&apos;s Shrinking, and What&apos;s Winning</Link></li>
+        <li><Link href="/resources/blogs/ux-career-ladder-india" className="text-accent hover:underline font-medium">The UX Career Ladder Is Broken in India. Here&apos;s the Path That Actually Works.</Link></li>
+        <li><Link href="/resources/blogs/gopicca-designer-to-product-leader" className="text-accent hover:underline font-medium">How Gopicca Went From Strong Designer to Future Product Leader in 4 Months</Link></li>
+      </ul>
+
+      <h2 id="about-author" className="font-heading text-2xl md:text-3xl font-bold text-carbon mt-10 mb-4">
+        About the Author
+      </h2>
+      <p className="text-base md:text-lg text-g600 leading-relaxed mb-8">
+        Shaik Murad is Co-founder and Head of Product &amp; Design at <Link href="/" className="text-accent hover:underline font-medium">Xperience Wave</Link>, a UX design studio based in Bangalore, working across designer mentorship, UX services for businesses, and a design community of 1,370+ designers.
+      </p>
+
+      <p className="text-base md:text-lg text-g500 italic mt-6">
+        - Murad, Co-founder &amp; Head of Product &amp; Design, Xperience Wave
+      </p>
+    </>
+  ),
   'gopicca-designer-to-product-leader': (
     <>
       <p className="text-lg md:text-xl text-g600 leading-relaxed mb-6">
@@ -14125,6 +14365,17 @@ const blogContent: Record<string, React.ReactNode> = {
 
 // Table of contents for each blog post
 const blogTableOfContents: Record<string, { id: string; title: string }[]> = {
+  'why-ux-designers-cant-get-interviews': [
+    { id: 'what-the-data-says', title: 'What the Data Actually Says About Clicking "Apply"' },
+    { id: 'delivering-vs-selling', title: 'Why the Gap Exists: Delivering vs Selling' },
+    { id: 'shampoo-on-the-shelf', title: 'The Shampoo on the Shelf' },
+    { id: 'know-your-customer', title: 'Know Your Customer: The Recruitment Funnel You\'ve Never Studied' },
+    { id: 'building-your-positioning', title: 'Building Your Positioning: The Shelf Label' },
+    { id: 'turn-heads-before-you-apply', title: 'Making Them Turn Their Heads Before You Apply' },
+    { id: 'what-to-do-this-week', title: 'What to Do This Week' },
+    { id: 'free-resource', title: 'Free Resource: The UX Recruitment Audience Map' },
+    { id: 'further-reading', title: 'Further Reading' },
+  ],
   'gopicca-designer-to-product-leader': [
     { id: 'where-she-started', title: 'Where She Started' },
     { id: 'the-fight-she-was-already-in', title: 'The Fight She Was Already In' },
@@ -14693,6 +14944,11 @@ const authorData: Record<string, { role: string; bio: string; image: string; lin
 
 // Blog-specific metadata for SEO
 const blogMetadata: Record<string, { title: string; description: string; keywords: string[] }> = {
+  'why-ux-designers-cant-get-interviews': {
+    title: 'Why UX Designers Can\'t Get Interviews (And What Actually Works Instead) | Xperience Wave',
+    description: 'You applied to 150 jobs and got nothing. The data shows mass applying performs worse than 15 targeted applications. Why delivering good design work and selling it to recruiters are separate skills, the four audiences and one gate in every UX hiring funnel, how to write a positioning statement, and a free UX Recruitment Audience Map.',
+    keywords: ['UX designers can\'t get interviews', 'not getting UX interview calls', 'UX job search strategy', 'UX designer positioning statement', 'UX resume 6 second scan', 'ATS resume UX designer', 'UX recruitment funnel', 'mass applying UX jobs', 'UX designer LinkedIn headline', 'UX portfolio for recruiters', 'UX hiring manager interview', 'UX job search India', 'designer personal positioning', 'UX recruitment audience map'],
+  },
   'career-conversation-non-design-manager': {
     title: 'How to Have a Career Growth Conversation When Your Manager Doesn\'t Understand Design | Xperience Wave',
     description: 'Most designers report to someone who doesn\'t come from design, and that gap is where careers stall. Why career conversations break down (goals that don\'t map to design, likeability feedback, borrowed promotion criteria), the translation problem underneath it, and six moves with exact sentences that make your growth visible to a non-design manager.',

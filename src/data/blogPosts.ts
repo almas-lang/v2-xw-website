@@ -57,6 +57,17 @@ export const getCategoryLabel = (category: string): string => {
 // Sample blog posts with Unsplash images
 export const blogPosts: BlogPost[] = [
   {
+    id: '64',
+    slug: 'why-ux-designers-cant-get-interviews',
+    title: 'Why UX Designers Can\'t Get Interviews (And What Actually Works Instead)',
+    excerpt: 'You applied to 150 jobs last month and got nothing. The data says mass applying makes it worse. Delivering good work and selling it to a recruitment audience are two separate skills. The four audiences and one gate in every design hiring funnel, how to build your positioning, and what to do this week.',
+    category: 'career-growth' as const,
+    image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&q=80',
+    author: { name: 'Shaik Murad' },
+    publishedAt: '2026-12-22T09:00:00+05:30',
+    readTime: '13 min',
+  },
+  {
     id: '63',
     slug: 'gopicca-designer-to-product-leader',
     title: 'How Gopicca Went From Strong Designer to Future Product Leader in 4 Months',

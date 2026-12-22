@@ -133,6 +133,11 @@ export const SEO: Record<string, SeoEntry> = {
 /** SEO title/description per blog slug. H1 on the page keeps the editorial headline. */
 export const blogSeo: Record<string, { title: string; description: string }> = {
 
+  'why-ux-designers-cant-get-interviews': {
+    title: 'Why UX Designers Can\'t Get Interviews (What Works)',
+    description: 'Mass applying lowers your interview rate. Learn the 4 audiences in every UX hiring funnel and how to position yourself so recruiters stop at your resume.',
+  },
+
   'gopicca-designer-to-product-leader': {
     title: 'Designer to Product Leader in 4 Months: Gopicca\'s Story',
     description: 'Gopicca was already a strong designer. What changed in 4 months: sharper framing, a leadership identity, and influence stakeholders act on.',

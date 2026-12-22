@@ -18,6 +18,7 @@ export type LeadType =
   | 'designer-mode-assessment'
   | 'agentic-ux-principles'
   | 'career-conversation-cheatsheet'
+  | 'ux-recruitment-audience-map'
   | 'design-strategy-gpt'
   | 'research-synthesis-gpt'
   | 'microcopy-writer-gpt'
@@ -88,6 +89,13 @@ const leadConfigs: Record<LeadType, LeadConfig> = {
     notificationSubject: '📊 New Career Conversation Cheatsheet Download',
     notificationText: 'Someone requested the Career Conversation Cheatsheet',
     leadSource: 'Career Conversation Cheatsheet',
+  },
+  // UX Recruitment Audience Map (email-only, no redirect)
+  'ux-recruitment-audience-map': {
+    name: 'UX Recruitment Audience Map',
+    notificationSubject: '📊 New Recruitment Audience Map Download',
+    notificationText: 'Someone requested the UX Recruitment Audience Map',
+    leadSource: 'UX Recruitment Audience Map',
   },
   // Design Team Systems Audit
   'design-team-systems-audit': {
@@ -444,6 +452,52 @@ export async function POST(request: NextRequest) {
         });
       } catch (error) {
         console.error('Failed to send career cheatsheet confirmation email:', error);
+      }
+    }
+
+    // Send confirmation email with download link for the recruitment audience map
+    if (leadType === 'ux-recruitment-audience-map') {
+      try {
+        await fetch('https://api.brevo.com/v3/smtp/email', {
+          method: 'POST',
+          headers: {
+            'accept': 'application/json',
+            'content-type': 'application/json',
+            'api-key': BREVO_API_KEY || '',
+          },
+          body: JSON.stringify({
+            sender: { name: 'Xperience Wave', email: 'team@xperiencewave.com' },
+            to: [{ email }],
+            subject: 'Your UX Recruitment Audience Map is Ready',
+            htmlContent: `
+              <style>@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Playfair+Display:wght@700&display=swap');</style>
+              <div style="font-family: 'Plus Jakarta Sans', Arial, sans-serif; max-width: 560px; margin: 0 auto; background: #ffffff; padding: 40px 32px;">
+                <div style="text-align: center;">
+                  <img src="https://www.xperiencewave.com/images/xw-logo-mobile.png" alt="Xperience Wave" style="height: 36px; margin-bottom: 32px;" />
+                  <h1 style="font-family: 'Playfair Display', Georgia, serif; color: #1A1A1A; font-size: 24px; font-weight: 700; margin: 0 0 12px;">
+                    Your Audience Map is Ready
+                  </h1>
+                  <p style="color: #666666; font-size: 15px; line-height: 1.6; margin: 0 0 28px;">
+                    Every audience in your hiring funnel broken down: who they are, what they scan for, what motivates them, their pet peeves, and how to speak their language. Keep it open before every application and every interview round.
+                  </p>
+                  <a href="https://drive.google.com/file/d/1pGVHF8XNOGnjNQliAp-YMqaxpGrwCs60/view" style="display: inline-block; padding: 14px 36px; background: #FF0023; color: #ffffff; text-decoration: none; font-weight: 600; border-radius: 8px; font-size: 16px;">
+                    Open the Audience Map &rarr;
+                  </a>
+                </div>
+                <div style="padding-top: 28px; margin-top: 28px; border-top: 1px solid #eee;">
+                  <p style="color: #999999; font-size: 13px; line-height: 1.5; text-align: center; margin: 0 0 16px;">
+                    Want to know which audience you&apos;re losing and why? <a href="https://app.xperiencewave.com/book/dc-strategy-call" style="color: #FF0023; text-decoration: none;">Book a free strategy call</a>
+                  </p>
+                  <p style="color: #bbbbbb; font-size: 11px; text-align: center; margin: 0;">
+                    Xperience Wave &middot; UX Mentorship &amp; Career Development &middot; Bangalore
+                  </p>
+                </div>
+              </div>
+            `,
+          }),
+        });
+      } catch (error) {
+        console.error('Failed to send recruitment audience map confirmation email:', error);
       }
     }
 

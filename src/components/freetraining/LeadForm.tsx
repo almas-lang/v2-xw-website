@@ -88,6 +88,8 @@ export function LeadForm({ onSuccess, onError, variant = 'default' }: LeadFormPr
       });
 
       const result = await response.json();
+      // Keep the Saleshub lead token (same cookie the tracker uses), so the booking page comes prefilled for this lead.
+      if (typeof result.lead_token === "string" && /^[a-f0-9]{16,64}$/i.test(result.lead_token)) document.cookie = `xw_lt=${encodeURIComponent(result.lead_token)}; Max-Age=${60 * 60 * 24 * 365}; Path=/; SameSite=Lax${location.protocol === "https:" ? "; Secure" : ""}`;
 
       // Track events regardless of webhook response
       trackFormSubmitted();

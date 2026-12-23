@@ -50,7 +50,9 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ success: false, error: 'SalesHub webhook failed' }, { status: 502 });
     }
 
-    return NextResponse.json({ success: true });
+    // Saleshub answers with the lead's token; the form keeps it so later Saleshub pages (booking) recognise the lead.
+    const data = (await response.json().catch(() => ({}))) as { lead_token?: string };
+    return NextResponse.json({ success: true, lead_token: data.lead_token ?? null });
   } catch (error) {
     console.error('SalesHub webhook error:', error);
     return NextResponse.json({ success: false, error: 'Internal server error' }, { status: 500 });
